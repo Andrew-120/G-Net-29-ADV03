@@ -1,0 +1,14 @@
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\bin\Debug\net8.0\Assignment 03 C# Advanced.exe
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\bin\Debug\net8.0\Assignment 03 C# Advanced.deps.json
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\bin\Debug\net8.0\Assignment 03 C# Advanced.runtimeconfig.json
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\bin\Debug\net8.0\Assignment 03 C# Advanced.dll
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\bin\Debug\net8.0\Assignment 03 C# Advanced.pdb
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\Assignment 03 C# Advanced.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\Assignment 03 C# Advanced.AssemblyInfoInputs.cache
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\Assignment 03 C# Advanced.AssemblyInfo.cs
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\Assignment 03 C# Advanced.csproj.CoreCompileInputs.cache
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\Assignment 03 C# Advanced.dll
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\refint\Assignment 03 C# Advanced.dll
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\Assignment 03 C# Advanced.pdb
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\Assignment 03 C# Advanced.genruntimeconfig.cache
+D:\C# Projects\Assignment 03 C# Advanced\Assignment 03 C# Advanced\obj\Debug\net8.0\ref\Assignment 03 C# Advanced.dll
